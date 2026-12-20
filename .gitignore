@@ -1,0 +1,11 @@
+# WorkBuddy local data (session memory / logs)
+.workbuddy/
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temp / logs
+*.tmp
+*.log

@@ -1,0 +1,38 @@
+﻿Run at: 2026-12-20 11:02:11
+User: COMPUTER\Administrator
+IsAdmin: True
+OK   [Run] Synapse3 (SYSTEM hive)
+SKIP [Run] Synapse3 (.DEFAULT hive) (already absent)
+OK   [Run] Everything (HKLM)
+OK   [Svc] CodexSandboxService.OpenAI.Codex -> Manual
+OK   [Svc] Razer Synapse Service -> Manual
+SKIP [Svc] RzActionSvc (already Manual)
+SKIP [Svc] Razer Game Manager Service (already Manual)
+OK   [Svc] Apple Mobile Device Service -> Manual
+OK   [Svc] OfficePLUS Service -> Manual
+FAIL [Svc] yy鍔犺浇鏈嶅姟 :: 找不到任何服务名称为“yy鍔犺浇鏈嶅姟”的服务。
+OK   [Svc] LDPlayerSvr -> Manual
+OK   [Svc] gupdate -> Manual
+SKIP [Svc] gupdatem (already Manual)
+OK   [Svc] GoogleUpdaterService160.0.8193.0 -> Manual
+OK   [Svc] GoogleUpdaterInternalService160.0.8193.0 -> Manual
+SKIP [Svc] edgeupdate (already Manual)
+OK   [Svc] edgeupdate1dca9622d64a17a -> Manual
+OK   [Svc] MapsBroker -> Manual
+OK   [Svc] WSLService -> Manual
+OK   [Task] WpsUpdateLogonTask_Administrator -> disabled
+OK   [Task] WpsUpdateTask_Administrator -> disabled
+OK   [Task] iTopEN ST2026 Task (One-Time) -> disabled
+FAIL [Task] Office Actions Server :: 系统找不到指定的文件。
+
+FAIL [Task] Office Automatic Updates 2.0 :: 系统找不到指定的文件。
+
+FAIL [Task] Office Background Push Maintenance :: 系统找不到指定的文件。
+
+FAIL [Task] Office Feature Updates Logon :: 系统找不到指定的文件。
+
+FAIL [Task] Office Startup Maintenance :: 系统找不到指定的文件。
+
+OK   [Task] StartCN -> disabled
+OK   [Task] StartDVR -> disabled
+DONE

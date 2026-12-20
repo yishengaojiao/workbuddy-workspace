@@ -1,0 +1,10 @@
+﻿Run at: 2026-12-20 11:03:39
+User: COMPUTER\Administrator
+IsAdmin: True
+OK   [Svc] yy service -> Manual (name from CSV)
+OK   [Task] Office Actions Server -> disabled
+OK   [Task] Office Automatic Updates 2.0 -> disabled
+OK   [Task] Office Background Push Maintenance -> disabled
+OK   [Task] Office Feature Updates Logon -> disabled
+OK   [Task] Office Startup Maintenance -> disabled
+DONE

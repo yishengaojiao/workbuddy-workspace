@@ -1,0 +1,8 @@
+﻿"Hive","Name","Value"
+"HKCU_Run","ctfmon","C:\Windows\system32\ctfmon.exe"
+"HKCU_Run","WorkBuddy.WorkBuddy","C:\Users\Administrator\AppData\Local\Programs\WorkBuddy\WorkBuddy.exe"
+"HKCU_Run","DISABLED_AIWorkbenchV2","""C:\Apps\AIWorkbench-v2\启动工作台(窗口版).vbs"""
+"HKCU_Run","DISABLED_AIWorkbenchGuard","""C:\Users\Administrator\AppData\Local\Programs\Python\Python313\pythonw.exe"" ""C:\Apps\AIWorkbench-v2\dev\guard.py"" --loop"
+"HKCU_Run","DISABLED_MuMuPlayerService","D:\MuMu Player 12\shell\MuMuPlayerService.exe"
+"HKU_SYSTEM_Run","Synapse3","C:\Program Files (x86)\Razer\Synapse3\WPFUI\Framework\Razer Synapse 3 Host\Razer Synapse 3.exe /StartMinimized"
+"HKU_DEFAULT_Run","Synapse3","C:\Program Files (x86)\Razer\Synapse3\WPFUI\Framework\Razer Synapse 3 Host\Razer Synapse 3.exe /StartMinimized"
